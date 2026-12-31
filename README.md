@@ -37,8 +37,8 @@ ssd-stored-xss/
 ````
 
 How to Run Locally (macOS + XAMPP)
-Install/open XAMPP and start Apache and MySQL from the XAMPP Control Panel.
-Create a database named xss_lab via http://localhost/phpmyadmin, then run:
+1. Install/open XAMPP and start Apache and MySQL from the XAMPP Control Panel.
+2. Create a database named xss_lab via http://localhost/phpmyadmin, then run:
 ````sql
 CREATE TABLE comments (
 id INT AUTO_INCREMENT PRIMARY KEY,
@@ -48,11 +48,12 @@ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 ````
 
-Place this repository's folders inside /Applications/XAMPP/xamppfiles/htdocs/.
-Open the vulnerable version: http://localhost/<folder-name>/vulnerable-code/
-Open the fixed version: http://localhost/<folder-name>/fixed-code/
+3. Place this repository's folders inside /Applications/XAMPP/xamppfiles/htdocs/.
+4. Open the vulnerable version: http://localhost/<folder-name>/vulnerable-code/
+5. Open the fixed version: http://localhost/<folder-name>/fixed-code/
+6. 
 Demo Videos
-Vulnerable site exploitation
-Fixed site re-test
+Vulnerable site exploitation https://drive.google.com/file/d/1V3vpYuM7lcsNY4WuFpd0Gl8BCZGllct1/view?usp=share_link 
+Fixed site re-test https://drive.google.com/file/d/1VQNrr4Sgk08xE96EBbJliINXmNHggAnD/view?usp=share_link
 Vulnerability Reference
 See references.md for the real-world CVE example (CVE-2024-23724, Ghost CMS) and additional sources.
